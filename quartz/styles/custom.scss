@@ -1,3 +1,199 @@
-@use "./base.scss";
+@use "./variables.scss" as *;
 
-// put your custom CSS here!
+:root {
+  --site-bg: #191724;
+  --site-surface: #26233a;
+  --site-surface-muted: #1f1d2e;
+  --site-text: #e0def4;
+  --site-muted: #908caa;
+  --site-accent: #9ccfd8;
+  --site-highlight: #f6c177;
+  --site-border: #393552;
+}
+
+html,
+body {
+  background: var(--site-bg);
+}
+
+body {
+  color: var(--site-text);
+}
+
+a {
+  color: var(--site-accent);
+}
+
+body[data-slug="index"] #quartz-root {
+  max-width: 1180px;
+}
+
+body[data-slug="index"] #quartz-body {
+  display: block;
+}
+
+body[data-slug="index"] #quartz-body > .sidebar {
+  display: none;
+}
+
+body[data-slug="index"] #quartz-body > .center {
+  width: 100%;
+  max-width: none;
+}
+
+body[data-slug="index"] .page-header,
+body[data-slug="index"] .page-footer,
+body[data-slug="index"] .center > hr {
+  display: none;
+}
+
+body[data-slug="now/index"] .page-listing,
+body[data-slug="now/history/index"] .page-listing {
+  display: none;
+}
+
+.personal-dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(240px, 0.8fr);
+  gap: 1.5rem;
+  padding: clamp(1rem, 4vw, 4rem) 0;
+}
+
+.dashboard-intro,
+.dashboard-section {
+  grid-column: 1;
+}
+
+.dashboard-intro {
+  padding: 1rem 0 2rem;
+}
+
+.dashboard-intro h1 {
+  max-width: 12ch;
+  margin: 0.5rem 0 1rem;
+  color: var(--site-text);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 0.98;
+}
+
+.eyebrow,
+.card-label {
+  margin: 0;
+  color: var(--site-highlight);
+  font-family: var(--codeFont);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
+
+.lead {
+  max-width: 52ch;
+  color: var(--site-muted);
+  font-size: 1.2rem;
+}
+
+.dashboard-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: 2rem;
+}
+
+.dashboard-nav a,
+.card-link {
+  color: var(--site-accent);
+  font-size: 0.95rem;
+}
+
+.dashboard-sidebar {
+  grid-column: 2;
+  grid-row: 1 / span 4;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dashboard-card {
+  display: block;
+  padding: 1.25rem;
+  border: 1px solid var(--site-border);
+  border-radius: 0.8rem;
+  background: var(--site-surface-muted);
+}
+
+.dashboard-card h2 {
+  margin: 0.5rem 0;
+  color: var(--site-text);
+}
+
+.dashboard-card p {
+  color: var(--site-muted);
+}
+
+.dashboard-card:hover {
+  border-color: var(--site-accent);
+  text-decoration: none;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: var(--site-accent);
+  box-shadow: 0 0 0 0.25rem rgba(156, 207, 216, 0.12);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--site-border);
+  padding-bottom: 0.6rem;
+}
+
+.section-heading a {
+  font-size: 0.85rem;
+}
+
+.dashboard-links {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.dashboard-links a {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--site-border);
+  padding: .8rem 0.7125rem;
+}
+
+.dashboard-links a span:last-child {
+  color: var(--site-muted);
+  font-size: 0.85rem;
+}
+
+@media all and (max-width: 800px) {
+  .personal-dashboard {
+    display: block;
+    padding-top: 1rem;
+  }
+
+  .dashboard-sidebar {
+    margin: 1rem 0 2rem;
+  }
+}
+
+footer ul {
+  gap: 1rem;
+}
+
+#layerNeko0 {
+  clip: rect(0px, 64px, 64px, 0px) !important;
+}
+
+.page-listing li.section-li > .section > .meta:empty {
+  margin: 0 7.2em 0 0;
+}

@@ -33,7 +33,7 @@ export default {
       title: "Lesemodus",
     },
     explorer: {
-      title: "navigation",
+      title: "Explorer",
     },
     footer: {
       createdWith: "Erstellt mit",

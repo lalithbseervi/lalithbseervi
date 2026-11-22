@@ -1,21 +1,47 @@
 ---
-title: about me
----
-    
-Hello World! I am Lalith B Seervi, an aspiring web developer from Bengaluru, India.
-
-I grew up around computers and was mostly fond of video games. 2020 was around the first time I started to seriously explore the field of Computer Science.
-
-One thing that has stuck with me from since then is the awe for the countless abstractions that we have, and in particular, the ones behind how computers communicate with each other. There's so much at play and yet the typical end-user need not understand any of it! Anyways, I will restrain myself for I may go on for hours at length about this.
-
-This is my digital garden / wiki, alongside a little about my [work](/projects). I like to [think](/thoughts) about some stuff, write some stuff, [hoard and share stuff](/bookmarks).
-
-[Check out what I'm upto these days.](./now)   
-
+title: Lalith B Seervi
+description: Software developer, builder of useful things, and curious learner.
 ---
 
-## Find me on
+<div class="personal-dashboard">
+  <section class="dashboard-intro">
+    <p class="eyebrow">~/HOME</p>
+    <h1>Welcome to my corner of the internet.</h1>
+    <!-- <p class="lead"></p> -->
+    <nav class="dashboard-nav" aria-label="Primary navigation">
+      <a href="/about">About</a>
+      <a href="/projects">Projects</a>
+      <a href="/now">Now</a>
+      <a href="/garden">Digital Garden</a>
+      <a href="/bookmarks">Bookmarks</a>
+    </nav>
+  </section>
 
-- [Linkedin](https://linkedin.com/in/lalithbseervi)
-- [Github](https://github.com/lalithbseervi)
-- [Email](mailto:lalithbseervi@gmail.com)
+  <aside class="dashboard-sidebar">
+    <section class="dashboard-card profile-card">
+      <p class="card-label">PROFILE</p>
+      <h2>Lalith B Seervi</h2>
+      <p>forever curious, passionate, and ambitious · Bengaluru, India</p>
+      <a class="card-link" href="/about">More about me →</a>
+    </section>
+    <section class="dashboard-card">
+      <p class="card-label">STATUS</p>
+      <p> <!-- <span class="status-dot" aria-hidden="true"></span> !--> Open to freelance and internship opportunities</p>
+      <a class="card-link" href="/now">See what I'm up to →</a>
+    </section>
+  </aside>
+
+  <section class="dashboard-section">
+    <div class="section-heading"><p class="card-label">WRITING</p><a href="/thoughts">Browse notes →</a></div>
+    <div class="dashboard-links">
+      <a href="/thoughts"><span>Thoughts</span><span>Notes and ideas →</span></a>
+      <a href="/til"><span>Today I learned</span><span>Small discoveries →</span></a>
+      <a href="/bookmarks"><span>Bookmarks</span><span>Things worth keeping →</span></a>
+    </div>
+  </section>
+</div>
+
+<script>
+  var NekoType = "lucy";
+</script>
+<script src="https://webneko.net/n20171213.js"></script>

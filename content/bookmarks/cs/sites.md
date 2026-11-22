@@ -49,6 +49,7 @@ title: sites
 3. [mapcn](https://mapcn.vercel.app/docs/installation)
 4. [loading state library](https://libraries.dev/orbs)
 5. [collection of ui libraries](https://toolfolio.com/)
+6. [VISA design system](https://design.visa.com/)
 
 ---
 
@@ -58,9 +59,15 @@ title: sites
 
 ---
 
+### Cybersecurity
+
+1. [browse disclosed bug bounty reports](https://hexbrainai.com/browse)
+2. [OWASP](https://owasp.org/)
+
 ### Network Programming
 
 1. [beej's guide to network programming](https://beej.us/guide/bgnet/html/)
+2. [free dns service](https://freedns.afraid.org/)
 
 ---
 
@@ -79,6 +86,7 @@ title: sites
 1. [Clean architecture on frontend by bespoyasov](https://bespoyasov.me/blog/clean-architecture-on-frontend/)
 2. [refactoring.guru](https://refactoring.guru/)
 3. [awesome architecture -- collection on distributed systems, sfw architecture, etc.](https://awesome-architecture.com/)
+4. [backend-from-first-principles](https://backend-from-first-principles.vercel.app/)
 
 ---
 
@@ -100,5 +108,9 @@ title: sites
 ### CSS
 
 1. [primer.style](https://primer.style/css/storybook/?path=/docs/introduction--docs)
+
+### Newletters and Readings
+
+1. [heapheaphurray](https://www.heapheaphurray.com/)
 
 ---

@@ -11,3 +11,4 @@ title: it tools
 5. [cssgridgenerator.io](https://cssgridgenerator.io/)
 6. [barkod.studio](https://barkod.studio)
 7. [apps.ankiweb.net](https://apps.ankiweb.net/)
+8. [search inside files and screenshots](https://github.com/yjid/kensaku)

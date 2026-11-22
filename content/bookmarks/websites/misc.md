@@ -12,6 +12,14 @@ title: miscellaneous
 8. [arvindguptatoys](arvindguptatoys.com)
 9. [typelit.io](https://www.typelit.io/)
 
+### when you are bored
+1. [inherentlyfunny.com](http://inherentlyfunny.com/)
+2. [pointlesssites.com](https://www.pointlesssites.com/our-favorites.asp)
+3. [slightlyinteresting.com](http://www.slightlyinteresting.com/)
+4. [theuselessweb](https://theuselessweb.com/)
+5. [totallyuselesswebsites](http://totallyuselesswebsites.com/)
+6. [boredbutton.com](http://boredbutton.com/)
+
 ### job portals
 
 1. [supersourcing](https://supersourcing.com/)
