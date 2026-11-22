@@ -197,3 +197,39 @@ footer ul {
 .page-listing li.section-li > .section > .meta:empty {
   margin: 0 7.2em 0 0;
 }
+
+body[data-slug="work"] .project-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 0.25rem;
+}
+
+body[data-slug="work"] .project-tools {
+  flex: 0 1 min(55ch, 65%);
+  min-width: 0;
+  max-width: min(55ch, 65%);
+  overflow-wrap: anywhere;
+}
+
+body[data-slug="work"] .project-date {
+  flex: 0 0 auto;
+  margin-left: auto;
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media all and (max-width: 600px) {
+  body[data-slug="work"] .project-meta {
+    flex-wrap: wrap;
+  }
+
+  body[data-slug="work"] .project-tools {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  body[data-slug="work"] .project-date {
+    width: 100%;
+  }
+}

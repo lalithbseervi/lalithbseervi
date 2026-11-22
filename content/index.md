@@ -10,7 +10,7 @@ description: Software developer, builder of useful things, and curious learner.
     <!-- <p class="lead"></p> -->
     <nav class="dashboard-nav" aria-label="Primary navigation">
       <a href="/about">About</a>
-      <a href="/projects">Projects</a>
+      <a href="/work">Projects / Work</a>
       <a href="/now">Now</a>
       <a href="/garden">Digital Garden</a>
       <a href="/bookmarks">Bookmarks</a>
