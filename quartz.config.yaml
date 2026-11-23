@@ -53,8 +53,8 @@ plugins:
     options:
       defaultDateType: modified
       priority:
-        - frontmatter
         - git
+        - frontmatter
         - filesystem
     order: 10
   - source: "@quartz-community/syntax-highlighting"

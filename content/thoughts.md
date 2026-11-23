@@ -8,4 +8,8 @@ title: things to think about
 - The man who asks a question is a fool for a minute, the man who does not ask is a fool for life. — Confucious 
 - Yesterday, I was clever, so I wanted to change the world. Today, I am wise, so I am changing myself. — Rumi
 - If you only do what you can do, then you'll never be more than what you are. — Master Shifu, Kung Fu Panda 3
-- I hear and I forget. I see and I remember. I do and I understand. — Xunzi <sup>[[1]](https://drandrewhuang.wordpress.com/2021/05/24/tracing-the-origins-of-i-hear-and-i-forget-i-see-and-i-remember-i-do-and-i-understand-probably-wrongly-attributed-to-confucius/) [[2]](https://english.stackexchange.com/questions/226886/origin-of-i-hear-and-i-forget-i-see-and-i-remember-i-do-and-i-understand)</sup>
+- I hear and I forget. I see and I remember. I do and I understand. — Xunzi <sup>[1] [2]</sup>
+
+[1]: https://drandrewhuang.wordpress.com/2021/05/24/tracing-the-origins-of-i-hear-and-i-forget-i-see-and-i-remember-i-do-and-i-understand-probably-wrongly-attributed-to-confucius/
+
+[2]: https://english.stackexchange.com/questions/226886/origin-of-i-hear-and-i-forget-i-see-and-i-remember-i-do-and-i-understand
