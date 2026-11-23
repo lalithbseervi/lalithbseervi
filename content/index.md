@@ -1,8 +1,3 @@
----
-title: Lalith B Seervi
-description: Software developer, builder of useful things, and curious learner.
----
-
 <div class="personal-dashboard">
   <section class="dashboard-intro">
     <p class="eyebrow">~/HOME</p>

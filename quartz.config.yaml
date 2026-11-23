@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Lalith B Seervi
-  pageTitleSuffix: " · Lalith B Seervi"
+  pageTitleSuffix: " · Web Portfolio"
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
