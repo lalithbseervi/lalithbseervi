@@ -5,10 +5,10 @@ title: learning
 ### General Wikis and Learning
 
 1. [Learn Anything](https://learn-anything.xyz/)
-2. [Troubleshooting automotives](simulator.electude.com)
+2. [Troubleshooting automotives](https://simulator.electude.com)
 3. [wikenigma -- wiki of unsolved questions](https://wikenigma.org.uk/)
-4. [informationisbeautiful.net](informationisbeautiful.net)
-5. [astroneo.space -- search stars](astroneo.space)
+4. [informationisbeautiful.net](https://informationisbeautiful.net)
+5. [astroneo.space -- search stars](https://astroneo.space)
 6. [the dictionary of obscure sorrows](https://www.thedictionaryofobscuresorrows.com/)
 7. [kanheman peak end rule](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule)
 8. [Neitschze hammer](https://philosophynow.org/issues/137/Nietzsches_Hammer)

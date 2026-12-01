@@ -1,0 +1,4 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://webneko.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://webneko.net; font-src 'self'; connect-src 'self'; frame-ancestors 'none';
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
