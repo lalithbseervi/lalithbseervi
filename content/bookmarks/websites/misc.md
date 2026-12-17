@@ -11,6 +11,7 @@ title: miscellaneous
 7. [murdle.com -- murder mysteries](https://murdermystery.com)
 8. [arvindguptatoys](https://arvindguptatoys.com)
 9. [typelit.io](https://www.typelit.io/)
+10. [fonts in use](https://fontsinuse.com/)
 
 ### when you are bored
 1. [inherentlyfunny.com](http://inherentlyfunny.com/)

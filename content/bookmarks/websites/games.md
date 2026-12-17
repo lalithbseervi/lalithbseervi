@@ -16,3 +16,5 @@ title: games
 12. [all variations of 2048 game](https://true65536.github.io/allthe2048/)
 13. [masa's games](http://masasgames.com/spacemuseumescape.html)
 14. [shoot others and keep your tank alive](https://diep.io/)
+15. [quickdrivegame.com](https://quickdrivegame.com/)
+16. [gappin game](https://gamelarp.com/play/gappin)

@@ -19,3 +19,4 @@ draft: true
 14. desmos hear graph
 15. alittleloveforyou.vercel.app/make
 16. fcksignups directory github
+17. [foreverliketh.is -- collection of webrings](https://foreverliketh.is/)
